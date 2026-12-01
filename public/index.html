@@ -163,7 +163,7 @@ section.block{padding:88px 0}
 .ev.minor .date{background:var(--navy)}
 .ev.past{opacity:.62}
 .ev.past .date{background:#6b7391}
-.ev .main{padding:20px 24px}
+.ev .main{padding:20px 24px;min-width:0}
 .ev .top{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
 .ev h3{margin:0;font-size:21px;font-weight:700;line-height:1.3}
 .chip{font-size:13px;font-weight:700;padding:3px 10px;border-radius:5px;background:#e6e9f4;color:#4a5273;white-space:nowrap}
@@ -172,8 +172,8 @@ section.block{padding:88px 0}
 .ev .meta{margin:6px 0 0;color:#4d5578;font-size:15px}
 .ev details{margin-top:10px}
 .ev summary{cursor:pointer;font-size:14.5px;font-weight:700;color:var(--blue);width:max-content;padding:4px 0}
-.ev dl{display:grid;grid-template-columns:82px 1fr;gap:8px 14px;margin:12px 0 4px;font-size:15px}
-.ev dt{color:#6a7292;font-weight:600}.ev dd{margin:0}
+.ev dl{display:grid;grid-template-columns:82px minmax(0,1fr);gap:8px 14px;margin:12px 0 4px;font-size:15px}
+.ev dt{color:#6a7292;font-weight:600}.ev dd{margin:0;overflow-wrap:anywhere}
 .weekly{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:22px;font-size:15.5px;color:#b9c1e2}
 .weekly strong{color:#fff}
 .final{margin-top:26px;border-radius:14px;overflow:hidden;background:linear-gradient(100deg,var(--red),#b8201a);color:#fff;padding:30px 30px;display:grid;grid-template-columns:auto 1fr;gap:6px 28px;align-items:center}
